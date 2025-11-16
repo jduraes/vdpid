@@ -1,0 +1,20 @@
+# z88dk / CP/M build artifacts
+*.bin
+*.ihx
+*_CODE.bin
+*_DATA.bin
+*_BSS.bin
+vdpid
+
+# Generic temporary files
+*.log
+*.tmp
+
+# Editor/IDE files
+*.swp
+*~
+.vscode/
+.idea/
+
+# Note: we intentionally do NOT ignore .COM so that VDPID.COM/vdpid.com
+# can be committed and distributed via GitHub releases.
