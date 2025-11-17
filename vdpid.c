@@ -121,11 +121,10 @@ int main(void) {
         print("- 512x212 max resolution\n");
         print("- Compatible with MSX2\n");
     } else {
-        print("Detected: V9938 or TMS9918A\n");
+        print("Detected: TMS9918A\n");
         print("Features:\n");
-        print("- 512x212 max resolution\n");
-        print("- No YJK colour modes\n");
-        print("- Compatible with MSX2\n");
+        print("- 256x192 max resolution\n");
+        print("- MSX1 compatible\n");
     }
     
     putchar('\r'); putchar('\n');
