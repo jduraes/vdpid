@@ -79,7 +79,7 @@ unsigned char vdp_read_status1(void) {
 
 int main(void) {
     unsigned char chip_id, n;
-    const char* label = "VDP Chip Identifier v0.1.0";
+    const char* label = "VDP Chip Identifier v0.1.1";
     const char *p;
 	
     print(label); putchar('\r'); putchar('\n');
